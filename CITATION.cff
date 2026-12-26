@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+type: dataset
+message: "If you use these paper lists or search scripts, please cite the published review."
+title: "Curated Paper Lists for Dynamic HVAC Modeling in Smart Buildings"
+authors:
+  - family-names: Shi
+    given-names: Shanrui
+  - family-names: Miyata
+    given-names: Shohei
+  - family-names: Akashi
+    given-names: Yasunori
+url: "https://github.com/shishanrui/Review-on-Dynamic-HVAC-Modeling-for-Smart-Buildings"
+preferred-citation:
+  type: article
+  title: "Review on dynamic HVAC modeling for smart buildings: Advancing fault detection and diagnosis, control optimization, and demand-side energy flexibility"
+  authors:
+    - family-names: Shi
+      given-names: Shanrui
+    - family-names: Miyata
+      given-names: Shohei
+    - family-names: Akashi
+      given-names: Yasunori
+  journal: "Journal of Building Engineering"
+  year: 2026
+  volume: 131
+  start: 117259
+  doi: "10.1016/j.jobe.2026.117259"
+  url: "https://www.sciencedirect.com/science/article/pii/S2352710226020814"

@@ -1,8 +1,8 @@
 # Curated Paper Lists for Dynamic HVAC Modeling in Smart Buildings
 
-This repository accompanies the review paper:
+This repository accompanies the following review in the *Journal of Building Engineering*.
 
-> **Review on dynamic HVAC modeling for smart buildings: advancing fault detection and diagnosis, control optimization, and demand-side energy flexibility**
+> **[Review on dynamic HVAC modeling for smart buildings: Advancing fault detection and diagnosis, control optimization, and demand-side energy flexibility](https://doi.org/10.1016/j.jobe.2026.117259)**
 
 It provides the curated and structured paper lists used to support the systematic analysis and synthesis presented in the review.
 
@@ -48,3 +48,7 @@ This group includes **184 studies** that focus primarily on:
 These studies provide methodological foundations and contextual background but are not the primary focus of the operational synthesis in the review.
 
 ## Citation
+
+If you use these paper lists or search scripts, please cite the published review.
+
+> Shi, S., Miyata, S., & Akashi, Y. (2026). Review on dynamic HVAC modeling for smart buildings: Advancing fault detection and diagnosis, control optimization, and demand-side energy flexibility. *Journal of Building Engineering, 131*, Article 117259. [https://doi.org/10.1016/j.jobe.2026.117259](https://doi.org/10.1016/j.jobe.2026.117259)
